@@ -1,0 +1,20 @@
+# Build outputs
+**/build/
+**/.gradle/
+**/out/
+
+# JVM and IDE artifacts
+*.class
+*.jar
+.idea/
+*.iml
+
+# Node and Angular
+node_modules/
+dist/
+.angular/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
