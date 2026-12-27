@@ -1,8 +1,10 @@
+
 val produto: Double = 19.99
 fun Desconto(produto: Double, desconto: Double): Double {
     return produto - (produto * desconto / 100)
 }
 fun main() {
+    
     val descontoAplicado = Desconto(produto, 10.0)
     println("O preço com desconto é: $descontoAplicado")
 
@@ -46,3 +48,4 @@ fun main2() {
         println("Média da turma: $mediaTurma")
     }
 }
+

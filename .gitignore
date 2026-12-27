@@ -1,6 +1,7 @@
 # Build outputs
 **/build/
 **/.gradle/
+**/bin/
 **/out/
 
 # JVM and IDE artifacts

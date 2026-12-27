@@ -4,12 +4,14 @@ Repositório de estudos com exercícios de TypeScript/JavaScript e um projeto Ko
 
 ## Estrutura
 
-- `angular/`: exemplos e exercícios de TypeScript e JavaScript.
+- `angular-exercises/`: exemplos e exercícios de TypeScript e JavaScript.
+- `angular-project/Teste/`: projeto Angular de estudo.
+- `java/`: exercícios em Java.
 - `kotlin/curso-kotlin/`: projeto Gradle Kotlin.
 
 ## Exercícios Angular
 
-Os arquivos em `angular/` ainda não fazem parte de uma aplicação Angular completa. Eles são exercícios introdutórios sobre:
+Os arquivos em `angular-exercises/` ainda não fazem parte de uma aplicação Angular completa. Eles são exercícios introdutórios sobre:
 
 - interfaces e tipos;
 - objetos e propriedades;

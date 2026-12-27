@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<ul>
+  <ol>
+    <li>{{nome}}</li>
+    <li>{{mensagem}}</li>
+  </ol>
+</ul>
+<p >{{produtos[0].nome}} - R$ {{produtos[0].preco | number:'1.2-2'}}  </p>
+<p >{{produtos[1].nome}} - R$ {{produtos[1].preco | number:'1.2-2'}}  </p>
+<button (click)="buttonText.set('Clicado!')">{{buttonText()}}</button>
